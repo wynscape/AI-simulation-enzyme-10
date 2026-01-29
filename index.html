@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Enzyme Kinetics Interactive</title>
+    <style>
+        :root {
+            --bg-color: #ffffff;
+            --text-color: #111;
+            --line-color: #aa00ff;
+            --grid-color: #d1d1d1;
+            --highlight-bg: rgba(0, 0, 0, 0.05);
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: #fafafa;
+            color: var(--text-color);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 15px;
+            margin: 0;
+            min-height: 100vh;
+            box-sizing: border-box;
+        }
+
+        .container {
+            background-color: var(--bg-color);
+            padding: 20px;
+            border-radius: 16px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+            width: 100%;
+            max-width: 600px;
+            box-sizing: border-box;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* Heading */
+        h1 {
+            margin: 0 0 5px 0;
+            text-align: center;
+            font-weight: 800;
+            font-size: clamp(0.9rem, 4vw, 1.4rem);
+            color: #000;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        .sub-heading {
+            text-align: center;
+            font-size: 0.7rem;
+            color: rgba(0, 0, 0, 0.5);
+            margin-bottom: 20px;
+            font-weight: 500;
+            letter-spacing: 0.5px;
+        }
+
+        /* Footer Style (Same as sub-heading) */
+        .footer-text {
+            text-align: center;
+            font-size: 0.7rem;
+            color: rgba(0, 0, 0, 0.5);
+            margin-top: 20px;
+            font-weight: 500;
+            letter-spacing: 0.5px;
+        }
+
+        /* Controls Grid */
+        .controls {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+            margin-bottom: 15px;
+        }
+
+        .control-group {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .label-bold {
+            font-weight: 700;
+            font-size: 0.75rem;
+            margin-bottom: 6px;
+            color: #444;
+            text-transform: uppercase;
+        }
+
+        /* Custom Dropdown Styling */
+        .select-wrapper {
+            position: relative;
+        }
+        
+        select {
+            padding: 12px;
+            padding-right: 35px; /* Space for arrow */
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            background-color: #f9f9f9;
+            font-size: 0.9rem;
+            color: #333;
+            width: 100%;
+            outline: none;
+            cursor: pointer;
+            /* Remove default browser arrow */
+            -webkit-appearance: none;
+            -mo
